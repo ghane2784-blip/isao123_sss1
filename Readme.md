@@ -73,4 +73,16 @@ https://mega.nz/file/f1wBVQ6S#cIiteysRJShNNY8TggTsxisTtVeRChfsReBzdJNJ-4A
 https://mega.nz/file/F2ggTLiJ#o0zyK4XNWXdATV1112IR80UUmKpKwNB-J7XP01oTBXI
 https://mega.nz/file/6S4yibxJ#xZjOHeJKIWpuVWz4BQn1rbkCb8hRn6kTH1iV5ATdAMQ
 https://mega.nz/file/pzd2RAYQ#WeidnntumEspsQdWOFZD7OtOiwnhCrj-yLZhqnUNkIY
------
+---
+obsidain and offline translator work with offlinetranslatorhub
+https://drive.google.com/file/d/1nzPm37xIppyRjK-6rXGFgbl5lYS69CUg/view?usp=sharing
+https://drive.google.com/file/d/1MU88iajoKn6ON9cFkFHRna_-8bWNFH-s/view?usp=sharing
+https://drive.google.com/file/d/18JqbimjWYXwXDAzOmDQW-8Lt4-ovRh-a/view?usp=sharing
+https://drive.google.com/file/d/1rCfjO4kgfjlF4mSVLhoeHm7jy09bEfSw/view?usp=sharing
+https://drive.google.com/file/d/1SZ_hVzwmu5jhMRFV9e0uaMQx70qSjJ3q/view?usp=sharing
+https://mega.nz/file/wPRhwTrL#eOxB5cuA1d8AkjgnsJNV9Lqw9gTU2DdbysNJZ07yOOE
+https://mega.nz/file/n4hGVbhB#4ZHMEunOzeHjhlR3f-J4dPbFWMLER0TLC81MZSBQubE
+https://mega.nz/file/Mr50QSbS#M91w8EGElWrBd1AkZpiqnkUGtymwoV_NXw_rbHgKPus
+https://mega.nz/file/mT4FVR5Y#uwl72FkCfsiHldr7oENG1_xHfm2pqlFj7jOE-9J9oZU
+https://mega.nz/file/pjl00bIA#iBYc39IQdnsyzz_nTdukpkSduC77TpAAaDdqlHgme40
+----
