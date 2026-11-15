@@ -85,4 +85,16 @@ https://mega.nz/file/n4hGVbhB#4ZHMEunOzeHjhlR3f-J4dPbFWMLER0TLC81MZSBQubE
 https://mega.nz/file/Mr50QSbS#M91w8EGElWrBd1AkZpiqnkUGtymwoV_NXw_rbHgKPus
 https://mega.nz/file/mT4FVR5Y#uwl72FkCfsiHldr7oENG1_xHfm2pqlFj7jOE-9J9oZU
 https://mega.nz/file/pjl00bIA#iBYc39IQdnsyzz_nTdukpkSduC77TpAAaDdqlHgme40
-----
+-----
+anki full deck
+https://drive.google.com/file/d/1L0phH4R8AIu-yQSHZMGN5TmOL8wcYPOG/view?usp=sharing
+https://drive.google.com/file/d/1jm55Jw1WG-n-yE98IO9usdPIGJhqrAwH/view?usp=sharing
+https://drive.google.com/file/d/1bwmpzh-4VWvfKd53N9VECUSD682eqFam/view?usp=sharing
+https://drive.google.com/file/d/1Mk5kSeGXDD7I4G7KCooT8j4Fnh0KlhLe/view?usp=sharing
+https://drive.google.com/file/d/1zmGWlPIJoitI9Y-QkDbXWsSQnUAXP0EV/view?usp=sharing
+https://mega.nz/file/ALJDmIiQ#Wz69f50OZs-2QiCsDmARa9c1ZD7ikY9Hctmv9CSWFUA
+https://mega.nz/file/3ppGETzC#csta8ksqylulM0InGlyGbAjaibebXV7B5vLMqMRSBck
+https://mega.nz/file/gmATTISJ#-PJcGkPMAojZ-4PSF5vr91wHJI8Ycdl_YFaOjnf0KpA
+https://mega.nz/file/fLIyxLQZ#fFKLNpc7I1wXanCnkr0dMNIQ_IQRIAicePcKqqDipgQ
+https://mega.nz/file/FnkimIpJ#g-8GiQ1XYCyVKoPbn7gWrLzMy7lAVzCpU1MDmp1yqhk
+-----
